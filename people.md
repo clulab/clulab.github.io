@@ -84,7 +84,7 @@ order: 1
 
 [Mahdi Rahimi](https://www.cs.arizona.edu/person/mahdi-rahimi), 2025 PhD in Computer Science.
 
-[MohammadHossein Rezaei](https://mhrezaei.com), 2025 BS in Computer Science, now at Scale.AI.
+[MohammadHossein Rezaei](https://mhrezaei.com), 2025 BS in Computer Science, now at Thinking Machines Lab.
 
 [Minglai Yang](https://ymingl.com), 2025 BS in Computer Science, now at Scale.AI.
 
